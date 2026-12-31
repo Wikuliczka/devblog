@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DevBlog — портфоліо Frontend Developer Олексія.">
+  <title>DevBlog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Головна навігація">
+      <div class="logo-div">
+        <div class="logo-icon">&lt;/&gt;</div>
+        <h2 class="logo">
+          Dev<span class="logo-span">Blog</span>
+        </h2>
+      </div>
+      <div class="nav-links">
+        <a class="active" href="#home">Головна</a>
+        <a href="#articles">Статті</a>
+        <a href="#stack">Проєкти</a>
+        <a href="#contact">Про мене</a>
+      </div>
+      <div class="nav-button">Зв'язатися✉️ </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-content">
+        <span class="eyebrow"><span class="status-dot"></span> Відкритий до пропозицій</span>
+        <h1>Привіт, я <span class="blue-text">Олексій</span><br><span class="purple-text">Frontend
+            Developer</span></h1>
+        <p class="hero-description">Пишу HTML, CSS, JavaScript та створюю зручні й сучасні інтерфейси. Захоплююсь
+          веброзробкою — від ідеї до готового проєкту.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#articles">📝 Читати статті</a>
+          <a class="button button-secondary" href="#contact">💬 Написати мені</a>
+        </div>
+        <div class="stats">
+          <div><strong>24</strong><span>Статті</span></div>
+          <div><strong>8 міс.</strong><span>у розробці</span></div>
+          <div><strong>6</strong><span>Проєктів</span></div>
+        </div>
+      </div>
+      <div class="code-window" aria-label="Приклад коду">
+        <div class="window-top">
+          <div class="window-dots"><i></i><i></i><i></i></div><span>about-me.js</span>
+        </div>
+        <pre><code><span class="code-blue">→</span> <span class="code-white">cat about-me.json</span> 
+{
+  <span class="code-green">"name"</span>: <span class="code-orange">"Олексій Приймак"</span>,
+  <span class="code-green">"role"</span>: <span class="code-orange">"Frontend Developer"</span>,
+  <span class="code-green">"stack"</span>: [<span class="code-orange">"HTML"</span>, <span class="code-orange">"CSS"</span>, <span class="code-orange">"JavaScript"</span>],
+  <span class="code-green">"learning"</span>: <span class="code-orange">"Створювати сайти"</span>,
+  <span class="code-green">"open to work"</span>: <span class="code-purple">true</span>
+  <span class="code-green">"location"</span>: <span class="code-orange">"Київ, Україна 🇺🇦"</span>
+}
+
+<span class="code-blue">→</span> <span class="cursor">▌</span></code></pre>
+      </div>
+    </section>
+
+    <section class="articles section container">
+      <div class="section-heading">
+        <h2>Останні статті</h2><a href="#articles">Всі статті <span>→</span></a>
+      </div>
+      <div class="article-grid">
+        <article class="article-card">
+          <div class="article-art art-blue"><span>🎨</span></div>
+          <div class="article-body"><span class="tag tag-blue">CSS</span>
+            <h3 class="article-h3">Як я навчився Tailwind за тиждень і <br> чому не хочу повертатись до CSS</h3>
+            <p class="article-p">Розбираю utility-first підхід на реальному <br> прикладі і пояснюю чому він змінив мій
+              підхід <br> до
+              верстки.</p>
+            <div class="article-meta"><span>14 берез. 2025</span><span>8 хв читати</span></div>
+          </div>
+        </article>
+        <article class="article-card">
+          <div class="article-art art-orange"><span>⚡</span></div>
+          <div class="article-body"><span class="tag tag-orange">JAVASCRIPT</span>
+            <h3 class="article-h3">Event Loop пояснений на кухонному <br> прикладі</h3>
+            <p class="article-p">Нарешті зрозумів async/await і Promise. <br> Пояснюю так як сам хотів прочитати рік
+              тому.</p>
+            <div class="article-meta"><span>3 берез. 2025</span><span>12 хв читати</span></div>
+          </div>
+        </article>
+        <article class="article-card">
+          <div class="article-art art-green"><span>🚀</span></div>
+          <div class="article-body"><span class="tag tag-green">Performance</span>
+            <h3 class="article-h3">Підняв Lighthouse з 43 до 96 балів <br> за один вечір</h3>
+            <p class="article-p">Конкретні виправлення: fetchpriority, lazy <br> loading, defer і WebP конвертація з
+              реальними <br>
+              цифрами до/після.</p>
+            <div class="article-meta"><span>22 лют. 2025</span><span>10 хв читати</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="stack-section">
+      <div class="container stack-inner">
+        <h2>Мій стек</h2>
+        <div class="skills-grid">
+          <div class="skill-column">
+            <h3>FRONTEND</h3>
+            <div class="skill">
+              <div class="skill-label"><span>HTML5 / Семантика</span><span>90%</span></div>
+              <div class="progress"><span class="skill-w1"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-label"><span>CSS / SCSS</span><span>85%</span></div>
+              <div class="progress"><span class="skill-w2"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-label"><span>JavaScript (ES6+)</span><span>70%</span></div>
+              <div class="progress"><span class="skill-w3"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-label"><span>Bootstrap / Tailwind</span><span>80%</span></div>
+              <div class="progress"><span class="skill-w4"></span></div>
+            </div>
+          </div>
+          <div class="skill-column">
+            <h3>ІНСТРУМЕНТИ</h3>
+            <div class="skill">
+              <div class="skill-label"><span>Git / GitHub</span><span>75%</span></div>
+              <div class="progress"><span class="skill-w5"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-label"><span>Figma (читаємо макети)</span><span>65%</span></div>
+              <div class="progress"><span class="skill-w6"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-label"><span>DevTools / Lighthouse</span><span>78%</span></div>
+              <div class="progress"><span class="skill-w7"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-label"><span>Вчу:React</span><span>30%</span></div>
+              <div class="progress"><span class="skill-w8"></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="tech-area">
+          <h3>ТЕХНОЛОГІЇ</h3>
+          <div class="tech-list">
+            <span>HTML5</span><span>CSS3</span><span>SCSS</span><span>JavaScript</span><span>Bootstrap
+              5</span><span>Tailwind
+              CSS</span><span>AOS</span><span>Lottie</span><span>Git</span><span>GItHub Pages</span><span>Figma</span>
+            <span>VS Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container contact-inner">
+        <h2>Написати <span class="blue-text">мені</span></h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Відкритий до співпраці</h3>
+            <p>Шукаю стажування або першу роботу у веб-розробці. Також <br> радо відповідаю на питання про навчання і
+              перший
+              досвід у <br>
+              професії.</p>
+            <a class="social-link" href="mailto:hello@example.com"><span
+                class="social-icon pink">🐙</span><span>github.com/oleksiy-dev</span> </a>
+            <a class="social-link" href="https://github.com/"><span
+                class="social-icon blue">💼</span><span>linkedin.com/in/oleksiy</span> </a>
+            <a class="social-link" href="https://t.me/"><span class="social-icon cyan">✈️</span><span>
+                @oleksiy_dev</span> </a>
+            <a class="social-link" href="https://www.linkedin.com/"><span
+                class="social-icon violet">📧</span><span>oleksiy@gmail.com</span> </a>
+          </div>
+          <form class="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+            <div class="form-row"><label>Ім'я<input type="text" name="name" placeholder="Твоє ім'я"
+                  required></label><label>Email<input type="email" name="email" placeholder="email@example.com"
+                  required></label></div>
+            <label>Тема<input type="text" name="subject" placeholder="Про що хочеш написати?" required></label>
+            <label>Повідомлення<textarea name="message" rows="4" placeholder="Напиши тут..."
+                required></textarea></label>
+            <button class="button button-primary submit-button" type="submit">Надіслати повідомлення
+              <span>→</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><span>© 2025 DevBlog · Зроблено з ❤️ і VS Code</span>
+      <div><a href="#home">Головна</a><a href="#articles">Статті</a><a href="#contact">GitHub</a></div>
+    </div>
+  </footer>
+</body>
+
+</html>
